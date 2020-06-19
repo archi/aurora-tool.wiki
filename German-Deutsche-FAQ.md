@@ -1,0 +1,1 @@
+Platzhalter für die FAQ zum [Forenthread auf diy-hifi-forum.eu](https://www.diy-hifi-forum.eu/forum/showthread.php?20634-aurora-tool-Werkzeug-zum-Umwandeln-eines-SigmaStudio-Exports-in-ein-Aurora-Plugin)
